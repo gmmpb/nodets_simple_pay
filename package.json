@@ -1,0 +1,40 @@
+{
+  "name": "simplepay-node",
+  "version": "1.0.0",
+  "description": "Node.js SDK for SimplePay.hu payment API.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gmmpb/simplepay-node.git"
+  },
+  "keywords": [
+    "simplepay",
+    "payment",
+    "sdk",
+    "nodejs",
+    "typescript"
+  ],
+  "author": "Mark Gemesi",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/gmmpb/simplepay-node/issues"
+  },
+  "homepage": "https://github.com/gmmpb/simplepay-node#readme",
+  "devDependencies": {
+    "@types/node": "^24.2.1",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "crypto": "^1.0.1",
+    "moment": "^2.30.1",
+    "ordered-uuid": "^1.1.0"
+  }
+}
